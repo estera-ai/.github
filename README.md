@@ -1,8 +1,8 @@
 <p align="center">
   <a href="https://www.tryestera.com">
     <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="./assets/estera-dark.svg">
-      <img alt="Estera" src="./assets/estera-light.svg" width="212">
+      <source media="(prefers-color-scheme: dark)" srcset="./profile/assets/estera-dark.svg">
+      <img alt="Estera" src="./profile/assets/estera-light.svg" width="212">
     </picture>
   </a>
 </p>
